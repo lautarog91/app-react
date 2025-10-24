@@ -1,0 +1,4 @@
+article{width: 500px;height: 550px;display: flex;flex-direction: column; align-items: center; background-color: rgb(208, 205, 205);margin-bottom:10%   }
+article img {width:70%;height: 50%;}
+article button{width:  100px;height: 40px; background-color: rgb(187, 165, 109); color: black;display: flex;align-items: center;  }
+article button p{ color: black;}

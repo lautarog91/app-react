@@ -1,0 +1,74 @@
+[{
+"id":"1",
+"name":"Guantes de box Buddha",
+"price":"33000",
+"category":"Guantes",
+"description":":Guantes de boxeo 12 oz",
+"imageurl":"/images/buddha.jpg"
+},
+{
+"id":"2",   
+"name":"Guantes de box Everlast",
+"price":"36000",
+"category":"Guantes",
+"description":":Guantes de boxeo 14 oz negros",
+"imageurl":"/images/everlast-2.jpg"
+},
+{
+"id":"3",
+"name":"Guantes de box Everlast",
+"price":"34000",
+"category":"Guantes",
+"description":":Guantes de boxeo 12 oz amarillos",
+"imageurl":"/images/everlast.jpg"
+},
+{
+"id":"4",
+"name":"Mancuernas tg",
+"price":"15000",
+"category":"Articulos",
+"description":":Mancuernas de peso 2 kg",
+"imageurl":"/images/mancuernas-2.jpg"
+},
+{
+"id":"5",
+"name":"Mancuernas",
+"price":"20000",
+"category":"Articulos",
+"description":":Mancuernas de 30 kg",
+"imageurl":"/images/mancuernas.jpg"
+},
+{
+"id":"6",
+"name":"Pera de box",
+"price":"50000",
+"category":"Bolsas",
+"description":":Pera de box",
+"imageurl":"/images/pera-de-box.jpg"
+},
+
+{
+"id":"7",
+"name":"Pesa rusa",
+"price":"30000",
+"category":"Bolsas",
+"description":":Pesa rusa de 4 kg",
+"imageurl":"/images/pesa-rusa.jpg"
+},
+{
+"id":"8",
+"name":"Guantes de box Proyect",
+"price":"25000",
+"category":"Guantes",
+"description":":Guantes de boxeo 12 oz blancos",
+"imageurl":"/images/proyect.jpg"
+},
+{
+"id":"9",
+"name":"Soga",
+"price":"10000",
+"category":"Articulos",
+"description":":Soga para saltar",
+"imageurl":"/images/soga.jpg"
+}
+]
